@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from appliedjukebox!")
+import pandas as pd
+
+df = pd.read_csv("data/data.csv")
