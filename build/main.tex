@@ -97,10 +97,27 @@ segments such as \enquote{How to Cite the Global Jukebox} are described in a mor
     \caption{Excerpt of the \texttt{README.md} within the Ensemble Study repository. The dataset itself isn't explained well, while other sections concerning citation and acknowledgements are more detailed.}
     \label{readme-struc}
 \end{figure}
-This led to noticable additional work for me, as I had to
-inspect and interpret the meaning of every \texttt{.csv} file individually.
-Especially in more technical domains, a \texttt{README.md} should provide 
+This led to noticable additional work, as I had to
+inspect and interpret the meaning of every CSV file individually.
+Especially in technical domains, a \texttt{README.md} should provide 
 the documentation needed in order to work with the data directly.
+Not only the documentation made working with the data much more difficult than expected, but also 
+the structure of the data itself. Figure \ref{codings-csv} shows the first few rows of
+\texttt{codings.csv} within VS-Code.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figs/codings-exc.png}
+    \caption{VS-Code view of \texttt{codings.csv}, using a CSV formatting plugin.}
+    \label{codings-csv}
+\end{figure}
+It took quite some time to properly understand 
+the structure of this \texttt{.csv} file.  
+The authors labeled variables with IDs from 1 to 12 (V1 to V12), 
+each capturing a specific aspect of the ensemble. 
+When I started inspecting the remaining CSV files, I encountered even more hurdles
+such as irregular column formatting that required extra care before analysis.
+
+- Name example of e-id sharing columns 343 349
 
 
 \section{Discussion and Outlook}
