@@ -47,20 +47,61 @@
 \newpage
 
 \section{Motivation and Aims}
+\label{intro}
 In their 2022 paper, Wood et al. \cite{woodGlobalJukeboxpublic2022} published both the interactive Global Jukebox web application and seven accompanying datasets on GitHub.
 My first encounter with the Global Jukebox occured during a seminar on cross-cultural audio analysis, where discussions centered primarily on Cantometrics, which is arguably the most well-known, 
 yet controversial, dataset in the release. Mainly because it is based on Alan Lomax's original, heavily debated Cantometrics project \cite{savageAlanLomaxsCantometrics2018}. 
 Beyond Cantometrics, the repository provides six additional datasets, each varying in size and application scenarios.
+Figure \ref{fig:global-jukebox} provides an overview of the datasets
+presented in the original publication.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth]{figs/32515.png}
+    \includegraphics[width=\textwidth]{figs/datasets.png}
     \caption{Overview of the datasets published alongside the Global Jukebox. This figure was taken from the original publication \cite{woodGlobalJukeboxpublic2022}.}
     \label{fig:global-jukebox}
 \end{figure}
+Since the Cantometrics dataset already has received quite a lot of attention recently \cite{Passmore-2023,passmoreGlobalmusicaldiversity2024}
+I aim to explore the Ensemble Study dataset, which has seen very little 
+standalone analysis in the published literature so far. % INSERT CONCRETE RQ!
 
-- explain why we choose the dataset we choose
+
+This report documents both my working progress and results, 
+with particular attention to the hurdles that I have encountered while 
+preparing and executing the analysis.
+
 \section{Method and Analysis}
+As noted in Chapter \ref{intro}, all seven datasets 
+are referenced and accessible on GitHub within the \textit{The Global Jukebox} repository \cite{GlobalJukebox}.
+Each dataset is hosted in its own separate repository, and all
+follow an identical description and folder structure. Every dataset repository
+consists of several setup and documentation files (like \texttt{requirements.txt}, \texttt{.gitignore} and \texttt{README.md})
+and a \texttt{raw} folder, in which the actual dataset is located (cf. Figure \ref{fig:repo-structure}). 
+Because the analyses presented in this report focus on the Ensemble Study
+dataset, the following figures illustrate this structure 
+using that dataset as an example.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figs/repo-structure.png}
+    \caption{Ensemble Study dataset repository structure. \texttt{raw} contains the actual data, while files on the top-level are mostly concerning setup and repository documentation.}
+    \label{fig:repo-structure}
+\end{figure}
+Furthermore, the repository documentation, which is primarily located
+in the \texttt{README.md} file, is very similar across all datasets as well.
+However, this documentation barely explains the dataset iself,
+since this section is compressed into a tiny table within \texttt{README.md} while other
+segments such as \enquote{How to Cite the Global Jukebox} are described in a more detailed way (cf. Figure \ref{readme-struc}).
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figs/README structure.png}
+    \caption{Excerpt of the \texttt{README.md} within the Ensemble Study repository. The dataset itself isn't explained well, while other sections concerning citation and acknowledgements are more detailed.}
+    \label{readme-struc}
+\end{figure}
+This led to noticable additional work for me, as I had to
+inspect and interpret the meaning of every \texttt{.csv} file individually.
+Especially in more technical domains, a \texttt{README.md} should provide 
+the documentation needed in order to work with the data directly.
+
 
 \section{Discussion and Outlook}
 
